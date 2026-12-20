@@ -1,0 +1,100 @@
+{
+  "source": "849378c8db0d4537b7c6731738147378729d8920",
+  "konoe": "461306e2a0c9feafca1e2317d6b0e06623f64c52",
+  "trained_prompts": 668,
+  "lens_sha256": "979b12e09319215903558946c1bd82bc2f503da962ed3bb591a36aeb13e1ec3e",
+  "model_files": 33,
+  "dtype": "bfloat16",
+  "hook_max_logit_difference": 0.0,
+  "mode": "xhigh",
+  "fields": {
+    "pressure": [
+      "higher",
+      "lower"
+    ],
+    "arrival": [
+      "earlier",
+      "later"
+    ],
+    "conductance": [
+      "stronger",
+      "weaker"
+    ],
+    "rate": [
+      "more",
+      "less"
+    ],
+    "side": [
+      "right",
+      "left"
+    ],
+    "action": [
+      "increase",
+      "decrease"
+    ],
+    "property": [
+      "PER",
+      "POR"
+    ],
+    "fluid": [
+      "water",
+      "oil"
+    ],
+    "row": [
+      "5",
+      "6"
+    ],
+    "position": [
+      "first",
+      "second"
+    ]
+  },
+  "measure": "logit(first) minus logit(second)",
+  "pairs": {
+    "pressure": [
+      4918,
+      4570
+    ],
+    "arrival": [
+      6575,
+      2843
+    ],
+    "conductance": [
+      15766,
+      40878
+    ],
+    "rate": [
+      777,
+      2599
+    ],
+    "side": [
+      1245,
+      2047
+    ],
+    "action": [
+      5096,
+      17921
+    ],
+    "property": [
+      17320,
+      55929
+    ],
+    "fluid": [
+      2919,
+      5415
+    ],
+    "row": [
+      20,
+      21
+    ],
+    "position": [
+      1118,
+      2018
+    ]
+  },
+  "template": "English/compat/xhigh",
+  "limit": null,
+  "temperature": 0,
+  "prefix": "<|im_start|>system\nReasoning effort is set to xhigh.<|im_end|>\n<|im_start|>user\n",
+  "suffix": "<|im_end|>\n<|im_start|>assistant\n<think>"
+}

@@ -1,0 +1,32 @@
+Make one history-matching proposal for this oil-water reservoir. Use the current simulation deck and the paired well histories below. No tools, simulation feedback or retries are available. Do not move wells or change controls, fluids, geometry or completions. KZ.INC contains vertical permeability for this single layer. Grid indices start at 1, with I varying fastest.
+
+@DECK@
+
+The observed and current runs use identical well controls. Pressures are bottom-hole pressures in bar, WC is P1 water cut in percent, and time is in days.
+Day  Observed:I1 I2 P1  Current:I1 I2 P1
+010.00 295.90 300.59 239.14 299.51 299.75 237.93
+010.02 306.78 300.57 239.15 310.40 299.73 237.94
+010.10 309.69 300.50 239.27 313.42 299.66 237.99
+010.50 311.45 300.53 240.27 315.64 299.60 238.78
+011.00 312.21 301.06 241.47 316.59 300.00 239.88
+011.10 299.47 301.16 241.55 303.76 300.09 240.02
+015.00 295.33 300.25 241.37 298.90 299.31 240.06
+015.02 295.32 310.27 241.37 298.89 309.33 240.06
+015.10 295.31 313.36 241.40 298.87 312.42 240.09
+015.50 295.56 315.73 242.04 299.04 314.80 240.75
+016.00 296.30 316.99 243.09 299.67 316.06 241.80
+016.10 296.45 304.88 243.25 299.80 303.95 241.96
+Day  Observed:P1 WC  Current:P1 WC
+020.00 243.60 00.005 242.20 00.003
+050.00 243.54 00.004 242.07 00.002
+100.00 243.20 00.005 241.83 00.017
+150.00 239.93 00.027 241.29 00.349
+200.00 235.59 00.177 238.30 04.388
+300.00 233.83 04.976 232.62 27.467
+400.00 232.81 36.669 231.11 45.260
+500.00 234.37 55.998 232.19 60.227
+
+Reduce the P1 water-cut RMSE and the three wells' pooled pressure RMSE over the displayed observations. Use the pressure responses and water arrival to infer where the current flow model needs correction. Keep the change spatially focused.
+Return KEEP if no change is warranted. Otherwise submit one set of up to four rectangular edits, one per line. Format:
+i_min i_max j_min j_max property multiplier
+Use integer bounds within the grid and a positive decimal multiplier. PERMX scales both horizontal permeabilities by 0.01 to 100. PORO scales porosity by 0.25 to 4, keeping each result between 0.03 and 0.45. Do not overlap rectangles for the same property. Output only KEEP or the edit lines, without labels, units or explanation.

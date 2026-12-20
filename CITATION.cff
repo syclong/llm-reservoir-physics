@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the accompanying paper when available."
+type: software
+title: "Subsurface Model Programming: How a Language Model Relates Reservoir Heterogeneity to Well Responses"
+authors:
+  - family-names: Song
+    given-names: Yanchen
+version: "0.1.0-rc.1"
+repository-code: "https://github.com/syclong/llm-reservoir-physics"
+keywords:
+  - reservoir simulation
+  - waterflooding
+  - Jacobian lens
+  - activation patching

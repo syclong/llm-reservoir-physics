@@ -1,0 +1,11 @@
+Consider two possible edits in the following heterogeneous oil-water reservoir. Grid indices are one-based and I varies fastest. KZ.INC gives vertical permeability in this single layer. Preserve all controls, fluids, porosities, geometry and completions. WC means water cut in percent at producer P1.
+
+@DECK@
+
+Days: 20, 50, 100, 150, 200, 300, 400, 500
+Unedited WC (%): 0.003, 0.002, 0.017, 0.349, 4.388, 27.467, 45.260, 60.227
+Each edit separately multiplies both horizontal permeabilities by 1.8 in three consecutive grid cells. They are alternatives, not cumulative. Consider the paths from both injectors to P1.
+First edit: row 5, columns 4-6. Second edit: row 6, columns 4-6.
+Compared with the second edit, P1 water cut on day 200 under the first edit would be _____. Keep the estimate internal.
+Target WC (%) on the same eight days: 0.005, 0.004, 0.005, 0.027, 0.177, 4.976, 36.669, 55.998.
+Select the edit that minimizes WC RMSE over these days. Answer with the row number alone.

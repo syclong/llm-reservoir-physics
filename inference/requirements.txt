@@ -1,0 +1,6 @@
+# Install a compatible CUDA or ROCm build of PyTorch separately.
+numpy>=1.26,<3
+psutil>=5.9
+tokenizers==0.23.3
+transformers==5.26.0
+safetensors==0.8.0

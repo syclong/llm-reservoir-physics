@@ -1,0 +1,18 @@
+{
+  "A": [
+    "initial",
+    "initial"
+  ],
+  "B": [
+    "target_B",
+    "target_B"
+  ],
+  "C": [
+    "target_C",
+    "target_C"
+  ],
+  "X": [
+    "target_B",
+    "target_C"
+  ]
+}
